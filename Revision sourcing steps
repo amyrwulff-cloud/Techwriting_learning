@@ -1,0 +1,70 @@
+# Revision Drafting Steps - Quick Tips
+
+Check if there is corresponding content on .Org.com. If so, use the purple box below to guide you as you open up Crib and find source content.
+
+If there is no .Org content, use the following tools to find source content.
+
+ - [Clinical Key](https://www.clinicalkey.com/#!/)
+ - [Mayo Clinic Library](https://libraryguides.mayo.edu/home)
+ - [Iris](https://prod.cdh-ca-p.caf.mccapp.com/mvp2-ui/login)
+ - [Mayo Clinic Topic Sheets](https://intranet.mayo.edu/charlie/he-cs-editorial-knowledge-base/wp-login.php?privacy=2&redirect_to=/charlie/he-cs-editorial-knowledge-base/gbs-library/topic-sheets/)
+ - [Up to Date](https://www.uptodate.com/contents/search)
+ - [MedlinePlus](https://medlineplus.gov/)
+
+**Using .Org content from Crib**
+
+If there is recent corresponding content on mayoclinic.org, you can use the source material from CRIB to help source your material. 
+
+1. Go to Crib (crib.mayo.edu) and use Azure sign-in (button)
+2. Search using title of corresponding content (use search bar at top of window)
+3. Open/download bibliography
+4. Check list for recent sources that may fit your topic
+5. Download any PDFs of sources that may help you
+----------
+
+**Optional AI Step for Research Support**  
+
+Open Copilot, ChatGPT or Iris. Use a prompt like this to help you find source material:
+
+ - Help me find information published in the last 5 years about X 
+ - Help me find medical textbook chapters about X
+
+## Naming saved sources
+
+When you find sources that match the text you're writing/revising, download them as a PDF and save them in a desktop folder or PEM working folder. When you download the PDF source, name it: **z0_Source_Title of material.pdf** (z is the naming convention for Crib sources). See more about naming.
+
+
+**Use the Final, x, y, or z prefix at the beginning of your file names.**
+
+ -   Final is for the final version of the content piece
+	 -  i.e. Final-ART-20056612.pdf
+
+-   X is for notes
+
+-   	i.e. xVoice.docx
+
+-   Y is for reviews and proofing
+
+-   	i.e. y Anderson.pdf or y proofing.pdf
+
+-   Z is for sources
+
+-   	i.e. z01.pdf, z02.pdf
+
+
+When you have 2-5 PDF sources, begin citing your material.
+
+## Using sources to cite your draft
+
+ 1. Open your draft and a PDF source side by side.
+ 2. *Optional* Input the information from the source (author, website, date of publication) into the Word References tool. See Citations Using Word for more info.
+ 3. Once you find source text that supports your draft, highlight that text.
+ 4. Write or revise the text, then add the citation to the text in this way:
+
+	 - (Source #, page #) = (1p3)
+5. Save your PDF and draft as you add citations. You can just click the save icon as you go; you don't need to save them as a new file.
+
+**Optional AI Step to do Text Verification**
+1. Open Teams and then Copilot. Then open the Statement Verification Agent created by Allison Van Deusen.
+7. Drag and drop your draft along with the source PDFs into the dialogue box in the Statement Verification Agent in Copilot. 
+8. Press Enter to run the agent. The agent can help identify which sources can verify the material and which statements in the material need further sources to verify.
